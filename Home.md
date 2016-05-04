@@ -1,1 +1,3 @@
-Welcome to the MeiqiaSDK-Android wiki!
+### Documentation Chapters
+
+- [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/Getting-Started)
