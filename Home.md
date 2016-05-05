@@ -4,9 +4,6 @@
 
 ## 快速集成美洽 SDK
 
-### Environment Required
-- JDK 7+
-
 ### AndroidStudio  [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.meiqia/meiqiasdk/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.meiqia/meiqiasdk)
 
 ```
@@ -99,7 +96,7 @@ compile 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'
 ### 1.初始化
 ``` java
 
-// MQImageLoader 的实现类目前有 GlideImageloader、PicassoImageLoader、UILImageLoader，根据你自己项目中已使用的图片加载库来选择
+// MQImageLoader 的实现类目前有 UILImageLoader、GlideImageloader、PicassoImageLoader、XUtilsImageLoader，根据你自己项目中已使用的图片加载库来选择
 MQConfig.init(this, "Your Appkey", new MQImageLoader的实现类(), new OnInitCallback() {
     @Override
     public void onSuccess(String clientId) {
@@ -151,7 +148,7 @@ Manifest.permission.WRITE_EXTERNAL_STORAGE, Manifest.permission.RECORD_AUDIO
 -dontwarn okio.**
 ```
 
-============== 下面是可选设置 ==============
+## 可选设置
 
 > 绑定开发者用户 id 上线
 
