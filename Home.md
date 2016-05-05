@@ -32,14 +32,10 @@ iOS 支持 6.0 以上。
 
 类似淘宝的阿里旺旺，你可以在你的电商 App 里方便的加入客服功能，我们提供了下面的体验 Demo，欢迎下载试用。
 
-[Android 电商 Demo 下载]()
-
-[iOS 电商 Demo 下载]()
+[电商 Demo](https://github.com/bingoogolapple/Meiqia-SDK-Android-UE-EC)
 
 ### 游戏的使用场景
 
 我们 SDK 支持横屏，你可以在横屏的游戏里方便调出客服，我们提供了下面的体验 Demo，欢迎试用。
 
-[Android 游戏 Demo 下载]()
-
-[iOS 游戏 Demo 下载]()
+[游戏 Demo](https://github.com/ksxkq/MQGameDemo)
